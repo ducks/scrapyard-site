@@ -1,4 +1,4 @@
-@font-face{font-family:Rosorup;src:local("Rosorup");font-display:swap}
+@font-face{font-family:Rosorup;src:local("Rosorup"),url(display.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url(plex.woff2);font-display:swap}
 @font-face{font-family:"IBM Plex Mono";src:url(plex-semibold.woff2);font-weight:600;font-display:swap}
 :root{
@@ -88,7 +88,6 @@ input,textarea,select{font-size:16px}
 .strip form{margin-left:auto}
 }
 
-h1,h2{font-family:Rosorup,"Arial Black",Arial,sans-serif;font-weight:900;letter-spacing:-.04em}
 h1{white-space:nowrap}
 .mast>div{min-width:0}
 section p{max-width:75ch;margin:20px 0 36px;color:var(--metal);white-space:pre-line}
